@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-003727-A934-LinearIndependentSetsAtAlephOneChromaticNumber",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c5bd9f306457cac8b7d6cac8e6d65a92f5171c23444e0075d87b0313cd3a43a6",
+      "source": {
+        "revision": "091a2f72534681b17ea3ed6304b40d97bc2d4bd3",
+        "path": "README.md",
+        "sha256": "58b8c67431107f54d53bcdc862e3d384970ea57c99d1fea8f50642f34f5bffbc",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 176 (PDF page 12), item 7, second paragraph. The sentence beginning “Does there exist a G of chromatic number” asks for a uniform positive linear bound.",
+        "prior_credit": "Erdős posed this formulation in 1995. The joint 1982 formulation also fixed the vertex cardinality. Feng and coauthors gave an affirmative answer to the unrestricted-cardinality version under the continuum hypothesis."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a graph $G$ with $\\chi(G)=\\aleph_1$ and a real constant $c>0$ such that, for every positive integer $n$, every subgraph of $G$ on $n$ vertices contains an independent set of size strictly greater than $cn$?",
+          "title": "Erdős’s linear independence question with aleph-one chromatic number",
+          "value": "This target records the precise chromatic number in Erdős’s 1995 formulation and lets the vertex cardinality vary."
+        },
+        "zh": {
+          "statement": "是否存在一个色数为 $\\aleph_1$ 的图 $G$ 与实常数 $c>0$，使得对每个正整数 $n$，$G$ 的每个有 $n$ 个顶点的子图都含有大小严格大于 $cn$ 的独立集？",
+          "title": "Erdős 对第一不可数色数图所提的线性独立集问题",
+          "value": "这条命题保留 Erdős 1995 年问句指定的色数，由构造自行决定顶点数。"
+        }
+      }
+    }
+  }
 }
